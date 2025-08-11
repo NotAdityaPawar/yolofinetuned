@@ -1,0 +1,4 @@
+train: /content/yolo_dataset/images  # path in Colab
+val: /content/yolo_dataset/images    # or separate val set
+nc: 3
+names: ["text", "image", "table"]
